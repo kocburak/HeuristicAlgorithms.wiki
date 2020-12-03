@@ -5,8 +5,7 @@ Original paper:
 https://ieeexplore.ieee.org/document/4425083
 
 There was some serious flaws on the original paper so I used this correction paper:
-https://www.researchgate.net/publication/280244004_A_comparative_study_of_metaheuristic_optimization_approaches_for_directional_overcurrent_re
-lays_coordination
+https://www.researchgate.net/publication/280244004_A_comparative_study_of_metaheuristic_optimization_approaches_for_directional_overcurrent_relays_coordination
 
 
 ### Gases Brownian Motion Optimization: an Algorithm for Optimization (GBMO)
